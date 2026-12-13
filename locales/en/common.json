@@ -9,7 +9,7 @@
   "email-login-error": "Something went wrong while sending the email. Please try again later.",
   "email-login-success": "A login link has been sent to your email address. The link will expire in 60 minutes.",
   "dont-have-an-account": "Don't have an account?",
-  "create-a-free-account": "Create a free account",
+  "create-a-free-account": "Create your free account",
   "sign-up": "Sign up",
   "agree-message-part": "By clicking {{button}}, you agree to our ",
   "terms": "Terms and Conditions",
