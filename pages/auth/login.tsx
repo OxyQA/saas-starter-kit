@@ -223,6 +223,15 @@ const Login: NextPageWithLayout<
           &nbsp;{t('create-a-free-account')}
         </Link>
       </p>
+      <p className="text-center text-sm text-gray-600 mt-1">
+        {t('trouble-signing-in')}
+        <Link
+          href="/auth/forgot-password"
+          className="font-medium text-primary hover:text-[color-mix(in_oklab,oklch(var(--p)),black_7%)]"
+        >
+          &nbsp;{t('reset-your-password')}
+        </Link>
+      </p>
     </>
   );
 };
