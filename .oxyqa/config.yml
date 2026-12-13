@@ -1,0 +1,11 @@
+# OxyQA/saas-starter-kit (fork used to verify OxyQA's app sandbox).
+maxCases: 4
+criteria:
+  sources: ["github", "pr-body"]
+execution:
+  enabled: true
+  maxDurationSec: 600
+  failCheckOnError: false
+reporting:
+  mode: report-only
+  prComment: true
